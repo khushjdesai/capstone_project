@@ -8,7 +8,6 @@ Business Questions:
 2. Is there a relationship between loan amounts and loan default status, or do larger loans perform worse?
 3. Which geographic region yields the highest total net profit from paid-off loans?
 
-AI Disclosure: Used documentation for pandas and matplotlib syntax.
 """
 
 import pandas as pd
